@@ -1,9 +1,9 @@
 # Star Catcher — a tiny game from one prompt
 
-
 [![make.fun](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
 [![rank](https://make.fun/badge/onichan179/one-prompt-game/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
 [![reward](https://make.fun/badge/onichan179/one-prompt-game/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
+
 [The agent builds a game from one prompt](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800) — my AI agent built a tiny browser game from a single prompt while I watched, and I filmed it.
 
 ## The game
